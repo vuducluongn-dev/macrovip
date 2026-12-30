@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "zcombomacro",
+  "version": "${version}",
+  "name": "Z Combo Macro",
+  "description": "Client-side configurable key combo macro.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.zcombomacro.ZComboMacroClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
